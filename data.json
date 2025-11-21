@@ -1,0 +1,375 @@
+[
+  {
+    "nome": "Persona 5 Royal",
+    "descricao": "Persona 5 Royal , abreviado como P5R e intitulado Persona 5: The Royal no Japão, é um relançamento aprimorado de Persona 5 .",
+    "data_criacao": 2019,
+    "link": "https://megamitensei.fandom.com/wiki/Persona_5_Royal",
+    "tags": [
+      "JRPG",
+      "Aventura",
+      "Drama",
+      "batalha por turnos"
+    ]
+  },
+  {
+    "nome": "Monster Hunter Portable 3rd",
+    "descricao": "Monster Hunter Portable 3rd , também conhecido não oficialmente como Monster Hunter Freedom 3 , é um jogo de ação de caça online para os consoles PSP e PlayStation 3 , e o terceiro lançamento na subsérie Freedom/Portable de Monster Hunter .",
+    "data_criacao": 2010,
+    "link": "https://monsterhunterwiki.org/wiki/Monster_Hunter_Portable_3rd",
+    "tags": [
+      "JRPG",
+      "Aventura",
+      "Caça",
+      "Ação"
+    ]
+  },
+  {
+    "nome": "The Witcher 3: Wild Hunt",
+    "descricao": "The Witcher 3: Wild Hunt é um jogo de RPG de ação ambientado em um mundo aberto de fantasia. O jogador controla Geralt de Rívia, um caçador de monstros conhecido como bruxo, que procura por sua filha adotiva Ciri.",
+    "data_criacao": 2015,
+    "link": "https://www.thewitcher.com/ca/pt-br/witcher3",
+    "tags": [
+      "RPG",
+      "Aventura",
+      "Drama",
+      "Ação"
+    ]
+  },
+  {
+    "nome": "Red Dead Redemption 2",
+    "descricao": "Red Dead Redemption 2 é um jogo de ação e aventura com tema de faroeste. A história se passa em 1899 e segue o fora-da-lei Arthur Morgan, um membro da gangue Van der Linde, em uma versão ficcionalizada do oeste, meio-oeste e sul dos Estados Unidos.",
+    "data_criacao": 2018,
+    "link": "https://www.rockstargames.com/br/reddeadredemption2",
+    "tags": [
+      "Ação",
+      "Aventura",
+      "Drama",
+      "jogo de tiro"
+    ]
+  },
+  {
+    "nome": "The Legend of Zelda: Breath of the Wild",
+    "descricao": "The Legend of Zelda: Breath of the Wild é um jogo de ação e aventura no qual os jogadores têm a tarefa de explorar o reino de Hyrule enquanto controlam Link, que acordou de um sono de cem anos.",
+    "data_criacao": 2017,
+    "link": "https://zelda.nintendo.com/",
+    "tags": [
+      "JRPG",
+      "Aventura",
+      "Drama",
+      "Ação"
+    ]
+  },
+  {
+    "nome": "Elden Ring",
+    "descricao": "Elden Ring é um jogo de RPG de ação desenvolvido pela FromSoftware. O jogador controla um Maculado que deve atravessar o reino das Terras Intermédias para encontrar todas as Grandes Runas, restaurar o Anel Elden e se tornar o Lorde Elden.",
+    "data_criacao": 2022,
+    "link": "https://en.bandainamcoent.eu/elden-ring/elden-ring",
+    "tags": [
+      "RPG",
+      "Aventura",
+      "Dificl",
+      "Souls-like"
+    ]
+  },
+  {
+    "nome": "Doom Eternal",
+    "descricao": "Um jogo de tiro em primeira pessoa acelerado e brutal, onde o jogador assume o papel do Doom Slayer para combater hordas demoníacas e salvar a Terra.",
+    "data_criacao": 2020,
+    "link": "https://doometernal.bethesda.net/",
+    "tags": [
+      "FPS",
+      "Ação",
+      "Hack and Slash",
+      "Gore",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "nome": "Hades",
+    "descricao": "Um roguelite de ação focado na narrativa, onde o jogador tenta escapar do submundo grego, encontrando deuses do Olimpo para auxiliar em suas fugas.",
+    "data_criacao": "2020",
+    "link": "https://www.supergiantgames.com/games/hades/",
+    "tags": [
+      "Roguelite",
+      "Hack and Slash",
+      "Ação",
+      "Mitologia"
+    ]
+  },
+  {
+    "nome": "Mass Effect 2",
+    "descricao": "Um RPG de ação com foco em escolhas narrativas profundas e tiroteios em terceira pessoa, parte de uma ópera espacial épica.",
+    "data_criacao": "2010",
+    "link": "https://www.ea.com/games/mass-effect/mass-effect-2",
+    "tags": [
+      "RPG de Ação",
+      "Sci-Fi",
+      "Escolhas",
+      "Aventura Espacial"
+    ]
+  },
+  {
+    "nome": "Divinity: Original Sin 2",
+    "descricao": "Um RPG tático isométrico com profundidade de sistemas e alta liberdade de interação, permitindo cooperação com até quatro jogadores.",
+    "data_criacao": "2017",
+    "link": "https://divinityoriginalsin2.com/",
+    "tags": [
+      "RPG Tático",
+      "WRPG",
+      "Fantasia",
+      "Multiplayer"
+    ]
+  },
+  {
+    "nome": "StarCraft II: Wings of Liberty",
+    "descricao": "O primeiro capítulo da trilogia de estratégia em tempo real, focado na facção Terran, conhecida por sua profundidade estratégica e cenário competitivo.",
+    "data_criacao": "2010",
+    "link": "https://starcraft2.blizzard.com/en-us/",
+    "tags": [
+      "Estratégia em Tempo Real",
+      "RTS",
+      "Esports",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "nome": "Cyberpunk 2077",
+    "descricao": "Um RPG de ação em mundo aberto ambientado na distópica Night City, onde os jogadores customizam um mercenário conhecido como V.",
+    "data_criacao": "2020",
+    "link": "https://www.cyberpunk.net/",
+    "tags": [
+      "RPG de Ação",
+      "Mundo Aberto",
+      "Cyberpunk",
+      "FPS"
+    ]
+  },
+  {
+    "nome": "Final Fantasy XIV: A Realm Reborn",
+    "descricao": "Um MMORPG de fantasia que se reergueu drasticamente após um relançamento, oferecendo uma das narrativas mais aclamadas do gênero.",
+    "data_criacao": "2013",
+    "link": "https://na.finalfantasyxiv.com/",
+    "tags": [
+      "MMORPG",
+      "Fantasia",
+      "JRPG",
+      "Multiplayer",
+      "História"
+    ]
+  },
+  {
+    "nome": "God of War (2018)",
+    "descricao": "Uma reinvenção da série, colocando Kratos em um mundo de mitologia nórdica, focado em combate tático e uma profunda relação pai-filho.",
+    "data_criacao": "2018",
+    "link": "https://www.playstation.com/pt-br/games/god-of-war/",
+    "tags": [
+      "Aventura",
+      "Ação",
+      "Mitologia Nórdica",
+      "Narrativa"
+    ]
+  },
+  {
+    "nome": "Resident Evil 4 (Remake)",
+    "descricao": "Um remake moderno do clássico survival horror, aprimorando a jogabilidade de tiro em terceira pessoa e o ambiente tenso de uma vila rural.",
+    "data_criacao": "2023",
+    "link": "https://www.residentevil.com/re4/pt-br/",
+    "tags": [
+      "Survival Horror",
+      "Ação",
+      "Terror",
+      "Tiro em Terceira Pessoa"
+    ]
+  },
+  {
+    "nome": "Apex Legends",
+    "descricao": "Um Battle Royale gratuito baseado em esquadrões de lendas com habilidades únicas, ambientado no universo Titanfall.",
+    "data_criacao": "2019",
+    "link": "https://www.ea.com/games/apex-legends",
+    "tags": [
+      "Battle Royale",
+      "FPS",
+      "Multiplayer",
+      "Hero Shooter"
+    ]
+  },
+  {
+    "nome": "Minecraft",
+    "descricao": "Um jogo sandbox 3D que permite aos jogadores construir mundos com blocos, explorar e sobreviver, sendo um fenômeno cultural global.",
+    "data_criacao": "2011",
+    "link": "https://www.minecraft.net/pt-br",
+    "tags": [
+      "Sandbox",
+      "Sobrevivência",
+      "Construção",
+      "Aventura"
+    ]
+  },
+  {
+    "nome": "The Sims 4",
+    "descricao": "Um jogo de simulação de vida onde os jogadores criam e controlam personagens virtuais, gerenciando suas carreiras e relacionamentos.",
+    "data_criacao": "2014",
+    "link": "https://www.ea.com/games/the-sims/the-sims-4",
+    "tags": [
+      "Simulação de Vida",
+      "Estratégia",
+      "Sandbox"
+    ]
+  },
+  {
+    "nome": "Street Fighter 6",
+    "descricao": "O mais recente título da icônica série de jogos de luta, combinando mecânicas clássicas com novos sistemas e modos inovadores.",
+    "data_criacao": "2023",
+    "link": "https://www.streetfighter.com/6/pt-br/",
+    "tags": [
+      "Luta",
+      "Arcade",
+      "Esports",
+      "Multiplayer"
+    ]
+  },
+  {
+    "nome": "Forza Horizon 5",
+    "descricao": "Um jogo de corrida de mundo aberto ambientado em uma versão fictícia e vibrante do México, com centenas de carros e eventos.",
+    "data_criacao": "2021",
+    "link": "https://forzamotorsport.net/en-us/games/forza-horizon-5",
+    "tags": [
+      "Corrida",
+      "Mundo Aberto",
+      "Simulação",
+      "Arcade"
+    ]
+  },
+  {
+    "nome": "Celeste",
+    "descricao": "Um jogo de plataforma 2D rigoroso e aclamado, conhecido por sua jogabilidade precisa e uma narrativa emocionante sobre saúde mental.",
+    "data_criacao": "2018",
+    "link": "https://www.celestegame.com/",
+    "tags": [
+      "Plataforma",
+      "Indie",
+      "Aventura",
+      "Desafio"
+    ]
+  },
+  {
+    "nome": "Terraria",
+    "descricao": "Um sandbox 2D com forte foco em exploração, combate e progressão RPG, frequentemente descrito como 'Minecraft em 2D'.",
+    "data_criacao": "2011",
+    "link": "https://terraria.org/",
+    "tags": [
+      "Sandbox",
+      "Ação RPG",
+      "Sobrevivência",
+      "Construção"
+    ]
+  },
+  {
+    "nome": "Valorant",
+    "descricao": "Um FPS tático 5v5 que combina a precisão do tiro de CS:GO com habilidades de heróis, focado em cenário competitivo.",
+    "data_criacao": "2020",
+    "link": "https://playvalorant.com/pt-br/",
+    "tags": [
+      "FPS Tático",
+      "Multiplayer",
+      "Esports",
+      "Hero Shooter"
+    ]
+  },
+  {
+    "nome": "Genshin Impact",
+    "descricao": "Um RPG de ação de mundo aberto com elementos gacha, inspirado em anime, que se tornou um fenômeno global em dispositivos móveis e PC.",
+    "data_criacao": "2020",
+    "link": "https://genshin.hoyoverse.com/en/",
+    "tags": [
+      "RPG de Ação",
+      "Gacha",
+      "Mundo Aberto",
+      "Fantasia"
+    ]
+  },
+  {
+    "nome": "Disco Elysium",
+    "descricao": "Um RPG isométrico com foco quase total em diálogo e construção de personagem através de suas habilidades e pensamentos, sem combate tradicional.",
+    "data_criacao": "2019",
+    "link": "https://discoelysium.com/",
+    "tags": [
+      "RPG Narrativo",
+      "Detetive",
+      "WRPG",
+      "História"
+    ]
+  },
+  {
+    "nome": "Sid Meier's Civilization VI",
+    "descricao": "O mais recente da aclamada série 4X de estratégia por turnos, onde o jogador lidera uma civilização desde a idade da pedra até a era espacial.",
+    "data_criacao": "2016",
+    "link": "https://civilization.com/",
+    "tags": [
+      "Estratégia por Turnos",
+      "4X",
+      "TBS",
+      "Simulação"
+    ]
+  },
+  {
+    "nome": "Outer Wilds",
+    "descricao": "Um jogo de exploração espacial onde o jogador está preso em um loop temporal, desvendando os segredos de um sistema solar condenado.",
+    "data_criacao": "2019",
+    "link": "https://outerwilds.com/",
+    "tags": [
+      "Exploração",
+      "Mistério",
+      "Aventura",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "nome": "League of Legends",
+    "descricao": "O MOBA mais popular do mundo, onde duas equipes de cinco campeões batalham para destruir a base inimiga.",
+    "data_criacao": "2009",
+    "link": "https://www.leagueoflegends.com/pt-br/",
+    "tags": [
+      "MOBA",
+      "Estratégia",
+      "Multiplayer",
+      "Esports"
+    ]
+  },
+  {
+    "nome": "Slay the Spire",
+    "descricao": "Um roguelike que combina a construção de baralho (deckbuilding) com elementos de RPG, gerando alta rejogabilidade e desafios táticos.",
+    "data_criacao": "2019",
+    "link": "https://www.megacrit.com/",
+    "tags": [
+      "Roguelike",
+      "Construção de Baralho",
+      "Estratégia",
+      "Indie"
+    ]
+  },
+  {
+    "nome": "Metro Exodus",
+    "descricao": "Um jogo de tiro em primeira pessoa de sobrevivência com elementos de terror, ambientado em uma Rússia pós-apocalíptica.",
+    "data_criacao": "2019",
+    "link": "https://www.metrothegame.com/",
+    "tags": [
+      "FPS",
+      "Sobrevivência",
+      "Pós-Apocalíptico",
+      "História"
+    ]
+  },
+  {
+    "nome": "Kingdom Hearts III",
+    "descricao": "O RPG de ação que conclui a saga Dark Seeker, misturando personagens da Disney e Pixar com o universo de Final Fantasy.",
+    "data_criacao": "2019",
+    "link": "https://www.square-enix-games.com/en_US/games/kingdom-hearts-iii",
+    "tags": [
+      "RPG de Ação",
+      "Crossover",
+      "Fantasia",
+      "JRPG"
+    ]
+  }
+]

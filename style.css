@@ -1,13 +1,13 @@
-@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap'); /* Importa a fonte Quicksand do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap'); 
 
 * {
     box-sizing: border-box; /* Garante que padding e border não aumentem o tamanho total do elemento */
 }
 
 :root {
-    --primary-color: #8ab4f8; /* Cor primária (azul claro) */
-    --secondary-color: #e8eaed; /* Cor secundária (cinza claro) */
-    --tertiary-color: #9aa0a6; /* Cor terciária (cinza médio) */
+    --primary-color: #ce1a17; /* Cor primária (azul claro) */
+    --secondary-color: #1d62c996; /* Cor secundária (cinza claro) */
+    --tertiary-color: #ce1a17; /* Cor terciária (cinza médio) */
     --bg-color: #202124; /* Cor de fundo (cinza escuro) */
 }
 
@@ -15,7 +15,7 @@ body {
     margin: 0; /* Remove a margem padrão do body */
     background: var(--bg-color); /* Define a cor de fundo usando uma variável */
     color: var(--secondary-color); /* Define a cor do texto padrão usando uma variável */
-    font-family: "Quicksand", sans-serif; /* Define a família da fonte */
+    font-family: "Science Gothic", sans-serif; /* Define a família da fonte */
 }
 
 header {
@@ -114,7 +114,7 @@ article:hover {
 }
 
 article h2 {
-    margin-top: 0; /* Remove a margem superior */
+    margin-top: 1rem; /* Remove a margem superior */
     font-weight: 600; /* Peso da fonte */
     font-size: 1.6rem; /* Tamanho da fonte */
     border-bottom: none; /* Sem borda inferior */
@@ -236,5 +236,15 @@ article a:hover {
 
     button { /* Estilos para o botão em telas muito pequenas */
         margin-top: 1rem; /* Adiciona margem no topo */
+    }
+}
+@keyframes fadein{
+    from{
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
     }
 }

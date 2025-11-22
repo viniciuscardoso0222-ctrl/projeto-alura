@@ -1,44 +1,56 @@
-let cardContainer = document.querySelector(".card-container");
-let dados= [];
+const caixaBusca = document.getElementById('caixa-busca');
+const botaoBusca = document.getElementById('botao-busca');
+const cardContainer = document.querySelector('.card-container');
 
-async function carregarDados() {
-    let resposta = await fetch("data.json");
-    dados = await resposta.json();
+let todosOsJogos = [];
 
-   const caixaBusca = document.getElementById("caixa-busca");
-   caixaBusca.addEventListener("input", buscar);
-}
+fetch('data.json')
+    .then(response => response.json())
+    .then(data => {
+        todosOsJogos = data;
+    })
+    .catch(error => console.error('Erro ao carregar os dados:', error));
 
-function renderizarCards(dados) {
-    cardContainer.innerHTML = ""; // Limpa o container antes de renderizar
-    for (let dado of dados) {
-        let article = document.createElement("article");
-        article.classList.add("card");
-        article.innerHTML = `
-        <h2>${dado.nome}</h2>
-        <p>${dado.data_criacao}</p>
-        <p class="descricao">${dado.descricao}</p>
-        <a href="${dado.link}" target="_blank">saiba mais</a>
-        `
-        cardContainer.appendChild(article);
-    }
-}
-
-function buscar() {
-    const termoBusca = document.getElementById("caixa-busca").value.toLowerCase();
+function iniciarBusca() {
+    const termoBusca = caixaBusca.value.toLowerCase();
     
-    if (termoBusca.trim() === "") {
-        renderizarCards([]); // Limpa os resultados se a busca estiver vazia
+    cardContainer.innerHTML = ''; 
+
+    if (!termoBusca) {
         return;
     }
 
-    const dadosFiltrados = dados.filter(dado => 
-        dado.nome.toLowerCase().includes(termoBusca) ||
-        dado.descricao.toLowerCase().includes(termoBusca) ||
-        dado.tags.some(tag => tag.toLowerCase().includes(termoBusca))
+    const resultados = todosOsJogos.filter(jogo => {
+        const nomeCorresponde = jogo.nome.toLowerCase().includes(termoBusca);
+        const tagCorresponde = jogo.tags.some(tag => tag.toLowerCase().includes(termoBusca));
+        
+        return nomeCorresponde || tagCorresponde;
+    }
     );
 
-    renderizarCards(dadosFiltrados);
+    if (resultados.length === 0) {
+        cardContainer.innerHTML = '<p>Nenhum jogo encontrado.</p>';
+    } else {
+        resultados.forEach(jogo => {
+            const card = document.createElement('article');
+            card.className = 'card';
+            card.innerHTML = `
+                <h2>${jogo.nome}</h2>
+                <p>${jogo.data_criacao}</p>
+                <p>${jogo.descricao}</p>
+                <a href="${jogo.link}" target="_blank">Saiba mais</a>
+                <p><strong>Tags:</strong> ${jogo.tags.join(', ')}</p>
+            `;
+            card.style.animation = `fadein 0.5s ease-out forwards`;
+            cardContainer.appendChild(card);
+        });
+    }
 }
 
-carregarDados();
+botaoBusca.addEventListener('click', iniciarBusca);
+
+caixaBusca.addEventListener('keyup', event => {
+    if (event.key === 'Enter') {
+        iniciarBusca();
+    }
+});

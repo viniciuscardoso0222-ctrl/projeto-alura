@@ -3,7 +3,7 @@
     "nome": "Persona 5 Royal",
     "descricao": "Persona 5 Royal , abreviado como P5R e intitulado Persona 5: The Royal no Japão, é um relançamento aprimorado de Persona 5 .",
     "data_criacao": 2019,
-    "link": "https://megamitensei.fandom.com/wiki/Persona_5_Royal",
+    "link": "https://persona.atlus.com/p5r/?lang=en",
     "tags": [
       "JRPG",
       "Aventura",
@@ -27,7 +27,6 @@
     "nome": "The Witcher 3: Wild Hunt",
     "descricao": "The Witcher 3: Wild Hunt é um jogo de RPG de ação ambientado em um mundo aberto de fantasia. O jogador controla Geralt de Rívia, um caçador de monstros conhecido como bruxo, que procura por sua filha adotiva Ciri.",
     "data_criacao": 2015,
-    "link": "https://www.thewitcher.com/ca/pt-br/witcher3",
     "tags": [
       "RPG",
       "Aventura",
@@ -370,6 +369,249 @@
       "Crossover",
       "Fantasia",
       "JRPG"
+    ]
+  },
+  {
+    "nome": "Hollow Knight",
+    "descricao": "Um jogo de ação e aventura 2D no estilo Metroidvania, ambientado no vasto reino subterrâneo de Hallownest. O jogador controla o Cavaleiro, um guerreiro insetoide, em uma jornada para desvendar os mistérios do reino em ruínas.",
+    "data_criacao": 2017,
+    "link": "https://www.hollowknight.com/",
+    "tags": [
+      "Metroidvania",
+      "Indie",
+      "Aventura",
+      "Plataforma",
+      "Desafio"
+    ]
+  },
+  {
+    "nome": "Stardew Valley",
+    "descricao": "Um RPG de simulação de fazenda onde o jogador herda uma fazenda abandonada e deve transformá-la em um lar próspero, cultivando, minerando, pescando e interagindo com os habitantes da cidade.",
+    "data_criacao": 2016,
+    "link": "https://www.stardewvalley.net/",
+    "tags": [
+      "Simulação",
+      "RPG",
+      "Fazenda",
+      "Indie",
+      "Relaxante"
+    ]
+  },
+  {
+    "nome": "Bloodborne",
+    "descricao": "Um RPG de ação da FromSoftware, conhecido por seu combate rápido e agressivo e sua atmosfera de terror gótico vitoriano. O jogador é um Caçador na cidade amaldiçoada de Yharnam, lutando contra feras e criaturas cósmicas.",
+    "data_criacao": 2015,
+    "link": "https://www.playstation.com/pt-br/games/bloodborne/",
+    "tags": [
+      "Ação RPG",
+      "Souls-like",
+      "Terror Gótico",
+      "Dificil"
+    ]
+  },
+  {
+    "nome": "Grand Theft Auto V",
+    "descricao": "Um jogo de ação e aventura em mundo aberto que permite aos jogadores explorar a cidade de Los Santos. A história segue três protagonistas criminosos enquanto eles realizam assaltos ambiciosos.",
+    "data_criacao": 2013,
+    "link": "https://www.rockstargames.com/gta-v",
+    "tags": [
+      "Ação",
+      "Mundo Aberto",
+      "Aventura",
+      "Crime"
+    ]
+  },
+  {
+    "nome": "Sekiro: Shadows Die Twice",
+    "descricao": "Um jogo de ação e aventura da FromSoftware focado em combate furtivo e duelos de espada precisos. O jogador controla um shinobi em uma jornada para resgatar seu mestre em um Japão feudal reimaginado.",
+    "data_criacao": 2019,
+    "link": "https://www.sekirothegame.com/",
+    "tags": [
+      "Ação",
+      "Aventura",
+      "Souls-like",
+      "Furtividade",
+      "Desafio"
+    ]
+  },
+  {
+    "nome": "Fallout: New Vegas",
+    "descricao": "Um RPG de ação pós-apocalíptico ambientado no deserto de Mojave. O jogador assume o papel de um mensageiro que, após sobreviver a uma tentativa de assassinato, se envolve em um conflito por controle da região.",
+    "data_criacao": 2010,
+    "link": "https://fallout.bethesda.net/games/fallout-new-vegas",
+    "tags": [
+      "RPG de Ação",
+      "Pós-Apocalíptico",
+      "Mundo Aberto",
+      "WRPG"
+    ]
+  },
+  {
+    "nome": "Portal 2",
+    "descricao": "Um jogo de quebra-cabeça em primeira pessoa que expande a jogabilidade baseada em portais do original, com uma campanha cooperativa e uma narrativa envolvente e humorística.",
+    "data_criacao": 2011,
+    "link": "https://www.thinkwithportals.com/",
+    "tags": [
+      "Quebra-cabeça",
+      "Plataforma",
+      "Ficção Científica",
+      "Comédia"
+    ]
+  },
+  {
+    "nome": "The Elder Scrolls V: Skyrim",
+    "descricao": "Um épico RPG de ação em mundo aberto onde o jogador é o Dragonborn, um herói profetizado com o poder de derrotar dragões que retornaram para ameaçar a terra de Skyrim.",
+    "data_criacao": 2011,
+    "link": "https://elderscrolls.bethesda.net/en/skyrim",
+    "tags": [
+      "RPG de Ação",
+      "Mundo Aberto",
+      "Fantasia",
+      "Aventura"
+    ]
+  },
+  {
+    "nome": "Nier: Automata",
+    "descricao": "Um RPG de ação com combate frenético e uma narrativa filosófica profunda sobre androides lutando em nome da humanidade em uma Terra pós-apocalíptica.",
+    "data_criacao": 2017,
+    "link": "https://nierautomata.square-enix-games.com/",
+    "tags": [
+      "RPG de Ação",
+      "Hack and Slash",
+      "Sci-Fi",
+      "História"
+    ]
+  },
+  {
+    "nome": "Undertale",
+    "descricao": "Um RPG indie onde ninguém precisa morrer. O jogador controla uma criança que cai em um mundo subterrâneo cheio de monstros e pode escolher entre lutar ou negociar para sair de conflitos.",
+    "data_criacao": 2015,
+    "link": "https://undertale.com/",
+    "tags": [
+      "RPG",
+      "Indie",
+      "Escolhas",
+      "Bullet Hell"
+    ]
+  },
+  {
+    "nome": "Cuphead",
+    "descricao": "Um jogo de ação 'run and gun' com um estilo visual inspirado em desenhos animados da década de 1930. Famoso por sua alta dificuldade e batalhas contra chefes criativos.",
+    "data_criacao": 2017,
+    "link": "https://cupheadgame.com/",
+    "tags": [
+      "Run and Gun",
+      "Plataforma",
+      "Indie",
+      "Desafio"
+    ]
+  },
+  {
+    "nome": "Super Mario Odyssey",
+    "descricao": "Um jogo de plataforma 3D onde Mario viaja por diversos reinos em sua nave, a Odyssey, para resgatar a Princesa Peach de Bowser. Introduz Cappy, um chapéu que permite a Mario possuir objetos e inimigos.",
+    "data_criacao": 2017,
+    "link": "https://www.nintendo.com/store/products/super-mario-odyssey-switch/",
+    "tags": [
+      "Plataforma 3D",
+      "Aventura",
+      "Sandbox"
+    ]
+  },
+  {
+    "nome": "Horizon Zero Dawn",
+    "descricao": "Um RPG de ação em mundo aberto ambientado em um futuro pós-apocalíptico onde a humanidade regrediu a tribos primitivas e máquinas robóticas gigantes dominam a terra.",
+    "data_criacao": 2017,
+    "link": "https://www.playstation.com/pt-br/games/horizon-zero-dawn/",
+    "tags": [
+      "RPG de Ação",
+      "Mundo Aberto",
+      "Sci-Fi",
+      "Aventura"
+    ]
+  },
+  {
+    "nome": "Ghost of Tsushima",
+    "descricao": "Um jogo de ação e aventura em mundo aberto que coloca o jogador no papel de Jin Sakai, um dos últimos samurais, durante a primeira invasão mongol no Japão.",
+    "data_criacao": 2020,
+    "link": "https://www.playstation.com/pt-br/games/ghost-of-tsushima/",
+    "tags": [
+      "Ação",
+      "Aventura",
+      "Mundo Aberto",
+      "Furtividade",
+      "Samurai"
+    ]
+  },
+  {
+    "nome": "Baldur's Gate 3",
+    "descricao": "Um RPG baseado no universo de Dungeons & Dragons, oferecendo liberdade sem precedentes para explorar, experimentar e interagir com um mundo que reage às suas escolhas.",
+    "data_criacao": 2023,
+    "link": "https://baldursgate3.game/",
+    "tags": [
+      "CRPG",
+      "RPG Tático",
+      "Fantasia",
+      "D&D"
+    ]
+  },
+  {
+    "nome": "Dead Cells",
+    "descricao": "Um jogo de ação e plataforma 'roguevania' (roguelite + metroidvania). O jogador explora um castelo em constante mudança, desbloqueando novas armas e habilidades a cada morte.",
+    "data_criacao": 2018,
+    "link": "https://dead-cells.com/",
+    "tags": [
+      "Roguelite",
+      "Metroidvania",
+      "Ação",
+      "Indie"
+    ]
+  },
+  {
+    "nome": "Control",
+    "descricao": "Um jogo de ação e aventura em terceira pessoa com elementos sobrenaturais. O jogador controla Jesse Faden, que adquire poderes telecinéticos enquanto explora a misteriosa agência secreta 'Federal Bureau of Control'.",
+    "data_criacao": 2019,
+    "link": "https://www.controlgame.com/",
+    "tags": [
+      "Ação",
+      "Aventura",
+      "Tiro em Terceira Pessoa",
+      "Sobrenatural"
+    ]
+  },
+  {
+    "nome": "It Takes Two",
+    "descricao": "Um jogo de plataforma e aventura projetado exclusivamente para jogo cooperativo. Dois jogadores controlam um casal em crise que foi transformado em bonecos e deve trabalhar junto para superar desafios.",
+    "data_criacao": 2021,
+    "link": "https://www.ea.com/games/it-takes-two",
+    "tags": [
+      "Cooperativo",
+      "Plataforma",
+      "Aventura",
+      "Quebra-cabeça"
+    ]
+  },
+  {
+    "nome": "Death Stranding",
+    "descricao": "Um jogo de ação e exploração de Hideo Kojima. Em um mundo pós-apocalíptico, o jogador controla Sam Porter Bridges, um entregador que deve reconectar cidades isoladas e salvar a humanidade.",
+    "data_criacao": 2019,
+    "link": "https://www.kojimaproductions.jp/en/death-stranding-pc",
+    "tags": [
+      "Ação",
+      "Exploração",
+      "Aventura",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "nome": "Final Fantasy VII Remake",
+    "descricao": "A primeira parte de uma recriação do clássico RPG de 1997. O jogo expande a história de Midgar, com um sistema de combate que mistura ação em tempo real com elementos estratégicos.",
+    "data_criacao": 2020,
+    "link": "https://ffvii-remake.square-enix-games.com/",
+    "tags": [
+      "RPG de Ação",
+      "JRPG",
+      "Fantasia",
+      "Sci-Fi"
     ]
   }
 ]

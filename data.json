@@ -1,6 +1,7 @@
 [
   {
     "nome": "Persona 5 Royal",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/kXL2M7yM6y022EuJAS1s3e1S.png",
     "descricao": "Persona 5 Royal , abreviado como P5R e intitulado Persona 5: The Royal no Japão, é um relançamento aprimorado de Persona 5 .",
     "data_criacao": 2019,
     "link": "https://persona.atlus.com/p5r/?lang=en",
@@ -13,6 +14,7 @@
   },
   {
     "nome": "Monster Hunter Portable 3rd",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/3/33/Monster_Hunter_Portable_3rd_Cover.png",
     "descricao": "Monster Hunter Portable 3rd , também conhecido não oficialmente como Monster Hunter Freedom 3 , é um jogo de ação de caça online para os consoles PSP e PlayStation 3 , e o terceiro lançamento na subsérie Freedom/Portable de Monster Hunter .",
     "data_criacao": 2010,
     "link": "https://monsterhunterwiki.org/wiki/Monster_Hunter_Portable_3rd",
@@ -25,6 +27,7 @@
   },
   {
     "nome": "The Witcher 3: Wild Hunt",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202009/2913/T6VRydP9sJEL2Yq32aK2nBNl.png",
     "descricao": "The Witcher 3: Wild Hunt é um jogo de RPG de ação ambientado em um mundo aberto de fantasia. O jogador controla Geralt de Rívia, um caçador de monstros conhecido como bruxo, que procura por sua filha adotiva Ciri.",
     "data_criacao": 2015,
     "tags": [
@@ -36,6 +39,7 @@
   },
   {
     "nome": "Red Dead Redemption 2",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2217/LsaRV3d22wS0Tq6tJGCDn6d3.png",
     "descricao": "Red Dead Redemption 2 é um jogo de ação e aventura com tema de faroeste. A história se passa em 1899 e segue o fora-da-lei Arthur Morgan, um membro da gangue Van der Linde, em uma versão ficcionalizada do oeste, meio-oeste e sul dos Estados Unidos.",
     "data_criacao": 2018,
     "link": "https://www.rockstargames.com/br/reddeadredemption2",
@@ -48,6 +52,7 @@
   },
   {
     "nome": "The Legend of Zelda: Breath of the Wild",
+    "imagem": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000000025/7137262b5a64d921e193653f8aa0b722925abc56803201a0118c5f3b1ae95e47",
     "descricao": "The Legend of Zelda: Breath of the Wild é um jogo de ação e aventura no qual os jogadores têm a tarefa de explorar o reino de Hyrule enquanto controlam Link, que acordou de um sono de cem anos.",
     "data_criacao": 2017,
     "link": "https://zelda.nintendo.com/",
@@ -60,6 +65,7 @@
   },
   {
     "nome": "Elden Ring",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202110/2000/aGhopp3MHpYyKresrQd2dEes.png",
     "descricao": "Elden Ring é um jogo de RPG de ação desenvolvido pela FromSoftware. O jogador controla um Maculado que deve atravessar o reino das Terras Intermédias para encontrar todas as Grandes Runas, restaurar o Anel Elden e se tornar o Lorde Elden.",
     "data_criacao": 2022,
     "link": "https://en.bandainamcoent.eu/elden-ring/elden-ring",
@@ -72,6 +78,7 @@
   },
   {
     "nome": "Doom Eternal",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2621/n020W3S1zVf2sWpYgmb1Y23s.png",
     "descricao": "Um jogo de tiro em primeira pessoa acelerado e brutal, onde o jogador assume o papel do Doom Slayer para combater hordas demoníacas e salvar a Terra.",
     "data_criacao": 2020,
     "link": "https://doometernal.bethesda.net/",
@@ -85,6 +92,7 @@
   },
   {
     "nome": "Hades",
+    "imagem": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/header.jpg?t=1690413295",
     "descricao": "Um roguelite de ação focado na narrativa, onde o jogador tenta escapar do submundo grego, encontrando deuses do Olimpo para auxiliar em suas fugas.",
     "data_criacao": "2020",
     "link": "https://www.supergiantgames.com/games/hades/",
@@ -97,6 +105,7 @@
   },
   {
     "nome": "Mass Effect 2",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/0/05/MassEffect2_cover.PNG",
     "descricao": "Um RPG de ação com foco em escolhas narrativas profundas e tiroteios em terceira pessoa, parte de uma ópera espacial épica.",
     "data_criacao": "2010",
     "link": "https://www.ea.com/games/mass-effect/mass-effect-2",
@@ -109,6 +118,7 @@
   },
   {
     "nome": "Divinity: Original Sin 2",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2014/Sj1lG4I42lF22vj2sHkYnOaV.png",
     "descricao": "Um RPG tático isométrico com profundidade de sistemas e alta liberdade de interação, permitindo cooperação com até quatro jogadores.",
     "data_criacao": "2017",
     "link": "https://divinityoriginalsin2.com/",
@@ -121,6 +131,7 @@
   },
   {
     "nome": "StarCraft II: Wings of Liberty",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/2/20/StarCraft_II_-_Wings_of_Liberty_box_art.jpg",
     "descricao": "O primeiro capítulo da trilogia de estratégia em tempo real, focado na facção Terran, conhecida por sua profundidade estratégica e cenário competitivo.",
     "data_criacao": "2010",
     "link": "https://starcraft2.blizzard.com/en-us/",
@@ -133,6 +144,7 @@
   },
   {
     "nome": "Cyberpunk 2077",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202103/0513/JzL2Xg8n1o22b512nL3c6QcI.png",
     "descricao": "Um RPG de ação em mundo aberto ambientado na distópica Night City, onde os jogadores customizam um mercenário conhecido como V.",
     "data_criacao": "2020",
     "link": "https://www.cyberpunk.net/",
@@ -145,6 +157,7 @@
   },
   {
     "nome": "Final Fantasy XIV: A Realm Reborn",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2115/h3n28N2F54s0aVohf2wT5AmN.png",
     "descricao": "Um MMORPG de fantasia que se reergueu drasticamente após um relançamento, oferecendo uma das narrativas mais aclamadas do gênero.",
     "data_criacao": "2013",
     "link": "https://na.finalfantasyxiv.com/",
@@ -158,6 +171,7 @@
   },
   {
     "nome": "God of War (2018)",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2217/p3pYq0Zgq5bQpG1iKfe54GgM.png",
     "descricao": "Uma reinvenção da série, colocando Kratos em um mundo de mitologia nórdica, focado em combate tático e uma profunda relação pai-filho.",
     "data_criacao": "2018",
     "link": "https://www.playstation.com/pt-br/games/god-of-war/",
@@ -170,6 +184,7 @@
   },
   {
     "nome": "Resident Evil 4 (Remake)",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202210/1310/uFp526p39gID5z1iF3VasmTj.png",
     "descricao": "Um remake moderno do clássico survival horror, aprimorando a jogabilidade de tiro em terceira pessoa e o ambiente tenso de uma vila rural.",
     "data_criacao": "2023",
     "link": "https://www.residentevil.com/re4/pt-br/",
@@ -182,6 +197,7 @@
   },
   {
     "nome": "Apex Legends",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202204/1916/p5b0DkVO145m442V4yV2rA5H.png",
     "descricao": "Um Battle Royale gratuito baseado em esquadrões de lendas com habilidades únicas, ambientado no universo Titanfall.",
     "data_criacao": "2019",
     "link": "https://www.ea.com/games/apex-legends",
@@ -194,6 +210,7 @@
   },
   {
     "nome": "Minecraft",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2115/L5M932UfAP7S2w5x2Amg5YgS.png",
     "descricao": "Um jogo sandbox 3D que permite aos jogadores construir mundos com blocos, explorar e sobreviver, sendo um fenômeno cultural global.",
     "data_criacao": "2011",
     "link": "https://www.minecraft.net/pt-br",
@@ -206,6 +223,7 @@
   },
   {
     "nome": "The Sims 4",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/y22CV4i2a2mOU22A0z2sE6eC.png",
     "descricao": "Um jogo de simulação de vida onde os jogadores criam e controlam personagens virtuais, gerenciando suas carreiras e relacionamentos.",
     "data_criacao": "2014",
     "link": "https://www.ea.com/games/the-sims/the-sims-4",
@@ -217,6 +235,7 @@
   },
   {
     "nome": "Street Fighter 6",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202212/0708/G7Bf2yA3p258yDC7A1vFh5jT.png",
     "descricao": "O mais recente título da icônica série de jogos de luta, combinando mecânicas clássicas com novos sistemas e modos inovadores.",
     "data_criacao": "2023",
     "link": "https://www.streetfighter.com/6/pt-br/",
@@ -229,6 +248,7 @@
   },
   {
     "nome": "Forza Horizon 5",
+    "imagem": "https://store-images.s-microsoft.com/image/apps.49800.13718773309227929.bebdcc0e-1ed6-4c99-9115-9cb059813295.f03f7584-55a7-4155-a1c2-3da4b6555519",
     "descricao": "Um jogo de corrida de mundo aberto ambientado em uma versão fictícia e vibrante do México, com centenas de carros e eventos.",
     "data_criacao": "2021",
     "link": "https://forzamotorsport.net/en-us/games/forza-horizon-5",
@@ -241,6 +261,7 @@
   },
   {
     "nome": "Celeste",
+    "imagem": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000000445/b2983257688554272155e463424f139626a573636253c381747352b21c54ad9b",
     "descricao": "Um jogo de plataforma 2D rigoroso e aclamado, conhecido por sua jogabilidade precisa e uma narrativa emocionante sobre saúde mental.",
     "data_criacao": "2018",
     "link": "https://www.celestegame.com/",
@@ -253,6 +274,7 @@
   },
   {
     "nome": "Terraria",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202011/1021/p9G4Z0tSj31TdzgO6hCs5o4d.png",
     "descricao": "Um sandbox 2D com forte foco em exploração, combate e progressão RPG, frequentemente descrito como 'Minecraft em 2D'.",
     "data_criacao": "2011",
     "link": "https://terraria.org/",
@@ -265,6 +287,7 @@
   },
   {
     "nome": "Valorant",
+    "imagem": "https://images.g2a.com/1024x768/1x1x0/valorant-points-25-eur-riot-key-europe-i10000207227012/5f044d1046177c4d373ab723",
     "descricao": "Um FPS tático 5v5 que combina a precisão do tiro de CS:GO com habilidades de heróis, focado em cenário competitivo.",
     "data_criacao": "2020",
     "link": "https://playvalorant.com/pt-br/",
@@ -277,6 +300,7 @@
   },
   {
     "nome": "Genshin Impact",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202106/0302/CfxUUEj94ZJz6aNralIKgH8i.png",
     "descricao": "Um RPG de ação de mundo aberto com elementos gacha, inspirado em anime, que se tornou um fenômeno global em dispositivos móveis e PC.",
     "data_criacao": "2020",
     "link": "https://genshin.hoyoverse.com/en/",
@@ -289,6 +313,7 @@
   },
   {
     "nome": "Disco Elysium",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202012/1719/L4oV2G1SNN3cprT2oB2a2y54.png",
     "descricao": "Um RPG isométrico com foco quase total em diálogo e construção de personagem através de suas habilidades e pensamentos, sem combate tradicional.",
     "data_criacao": "2019",
     "link": "https://discoelysium.com/",
@@ -301,6 +326,7 @@
   },
   {
     "nome": "Sid Meier's Civilization VI",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/Lp5uJ25gq22o2g3A9v1W312L.png",
     "descricao": "O mais recente da aclamada série 4X de estratégia por turnos, onde o jogador lidera uma civilização desde a idade da pedra até a era espacial.",
     "data_criacao": "2016",
     "link": "https://civilization.com/",
@@ -313,6 +339,7 @@
   },
   {
     "nome": "Outer Wilds",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202208/1013/jZRYYjYdYJNb9aJj35iFfT5S.png",
     "descricao": "Um jogo de exploração espacial onde o jogador está preso em um loop temporal, desvendando os segredos de um sistema solar condenado.",
     "data_criacao": "2019",
     "link": "https://outerwilds.com/",
@@ -325,6 +352,7 @@
   },
   {
     "nome": "League of Legends",
+    "imagem": "https://images.g2a.com/1024x768/1x1x0/league-of-legends-10-eur-riot-points-eune-riot-key-i10000000158031/5d54020a7e696c78a026d363",
     "descricao": "O MOBA mais popular do mundo, onde duas equipes de cinco campeões batalham para destruir a base inimiga.",
     "data_criacao": "2009",
     "link": "https://www.leagueoflegends.com/pt-br/",
@@ -337,6 +365,7 @@
   },
   {
     "nome": "Slay the Spire",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/y22CV4i2a2mOU22A0z2sE6eC.png",
     "descricao": "Um roguelike que combina a construção de baralho (deckbuilding) com elementos de RPG, gerando alta rejogabilidade e desafios táticos.",
     "data_criacao": "2019",
     "link": "https://www.megacrit.com/",
@@ -349,6 +378,7 @@
   },
   {
     "nome": "Metro Exodus",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202103/1711/p9crDB24p2Z2bT2yB2q3J3bO.png",
     "descricao": "Um jogo de tiro em primeira pessoa de sobrevivência com elementos de terror, ambientado em uma Rússia pós-apocalíptica.",
     "data_criacao": "2019",
     "link": "https://www.metrothegame.com/",
@@ -361,6 +391,7 @@
   },
   {
     "nome": "Kingdom Hearts III",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/dF54a03OTJb2PZ3P5V2o6a41.png",
     "descricao": "O RPG de ação que conclui a saga Dark Seeker, misturando personagens da Disney e Pixar com o universo de Final Fantasy.",
     "data_criacao": "2019",
     "link": "https://www.square-enix-games.com/en_US/games/kingdom-hearts-iii",
@@ -373,6 +404,7 @@
   },
   {
     "nome": "Hollow Knight",
+    "imagem": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/header.jpg?t=1667343555",
     "descricao": "Um jogo de ação e aventura 2D no estilo Metroidvania, ambientado no vasto reino subterrâneo de Hallownest. O jogador controla o Cavaleiro, um guerreiro insetoide, em uma jornada para desvendar os mistérios do reino em ruínas.",
     "data_criacao": 2017,
     "link": "https://www.hollowknight.com/",
@@ -386,6 +418,7 @@
   },
   {
     "nome": "Stardew Valley",
+    "imagem": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg?t=1666914635",
     "descricao": "Um RPG de simulação de fazenda onde o jogador herda uma fazenda abandonada e deve transformá-la em um lar próspero, cultivando, minerando, pescando e interagindo com os habitantes da cidade.",
     "data_criacao": 2016,
     "link": "https://www.stardewvalley.net/",
@@ -399,6 +432,7 @@
   },
   {
     "nome": "Bloodborne",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/y22CV4i2a2mOU22A0z2sE6eC.png",
     "descricao": "Um RPG de ação da FromSoftware, conhecido por seu combate rápido e agressivo e sua atmosfera de terror gótico vitoriano. O jogador é um Caçador na cidade amaldiçoada de Yharnam, lutando contra feras e criaturas cósmicas.",
     "data_criacao": 2015,
     "link": "https://www.playstation.com/pt-br/games/bloodborne/",
@@ -411,6 +445,7 @@
   },
   {
     "nome": "Grand Theft Auto V",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202108/0410/1z1aA6Y52i5592e1lG0a5T1d.png",
     "descricao": "Um jogo de ação e aventura em mundo aberto que permite aos jogadores explorar a cidade de Los Santos. A história segue três protagonistas criminosos enquanto eles realizam assaltos ambiciosos.",
     "data_criacao": 2013,
     "link": "https://www.rockstargames.com/gta-v",
@@ -423,6 +458,7 @@
   },
   {
     "nome": "Sekiro: Shadows Die Twice",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/y22CV4i2a2mOU22A0z2sE6eC.png",
     "descricao": "Um jogo de ação e aventura da FromSoftware focado em combate furtivo e duelos de espada precisos. O jogador controla um shinobi em uma jornada para resgatar seu mestre em um Japão feudal reimaginado.",
     "data_criacao": 2019,
     "link": "https://www.sekirothegame.com/",
@@ -436,6 +472,7 @@
   },
   {
     "nome": "Fallout: New Vegas",
+    "imagem": "https://cdn.cloudflare.steamstatic.com/steam/apps/22380/header.jpg?t=1672342932",
     "descricao": "Um RPG de ação pós-apocalíptico ambientado no deserto de Mojave. O jogador assume o papel de um mensageiro que, após sobreviver a uma tentativa de assassinato, se envolve em um conflito por controle da região.",
     "data_criacao": 2010,
     "link": "https://fallout.bethesda.net/games/fallout-new-vegas",
@@ -448,6 +485,7 @@
   },
   {
     "nome": "Portal 2",
+    "imagem": "https://cdn.cloudflare.steamstatic.com/steam/apps/620/header.jpg?t=1690569995",
     "descricao": "Um jogo de quebra-cabeça em primeira pessoa que expande a jogabilidade baseada em portais do original, com uma campanha cooperativa e uma narrativa envolvente e humorística.",
     "data_criacao": 2011,
     "link": "https://www.thinkwithportals.com/",
@@ -460,6 +498,7 @@
   },
   {
     "nome": "The Elder Scrolls V: Skyrim",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202108/0410/A6lVd2D4s5nJNBnca2Xb32oW.png",
     "descricao": "Um épico RPG de ação em mundo aberto onde o jogador é o Dragonborn, um herói profetizado com o poder de derrotar dragões que retornaram para ameaçar a terra de Skyrim.",
     "data_criacao": 2011,
     "link": "https://elderscrolls.bethesda.net/en/skyrim",
@@ -472,6 +511,7 @@
   },
   {
     "nome": "Nier: Automata",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/y22CV4i2a2mOU22A0z2sE6eC.png",
     "descricao": "Um RPG de ação com combate frenético e uma narrativa filosófica profunda sobre androides lutando em nome da humanidade em uma Terra pós-apocalíptica.",
     "data_criacao": 2017,
     "link": "https://nierautomata.square-enix-games.com/",
@@ -484,6 +524,7 @@
   },
   {
     "nome": "Undertale",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202102/0403/YEV3A3c8aUaZq9s9n3t9pA3g.png",
     "descricao": "Um RPG indie onde ninguém precisa morrer. O jogador controla uma criança que cai em um mundo subterrâneo cheio de monstros e pode escolher entre lutar ou negociar para sair de conflitos.",
     "data_criacao": 2015,
     "link": "https://undertale.com/",
@@ -496,6 +537,7 @@
   },
   {
     "nome": "Cuphead",
+    "imagem": "https://cdn.cloudflare.steamstatic.com/steam/apps/268910/header.jpg?t=1673406889",
     "descricao": "Um jogo de ação 'run and gun' com um estilo visual inspirado em desenhos animados da década de 1930. Famoso por sua alta dificuldade e batalhas contra chefes criativos.",
     "data_criacao": 2017,
     "link": "https://cupheadgame.com/",
@@ -508,6 +550,7 @@
   },
   {
     "nome": "Super Mario Odyssey",
+    "imagem": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000001239/b95036f6a32097893b890847956a312d8a1c2b70c3855b17a9a4b27b0b6a2879",
     "descricao": "Um jogo de plataforma 3D onde Mario viaja por diversos reinos em sua nave, a Odyssey, para resgatar a Princesa Peach de Bowser. Introduz Cappy, um chapéu que permite a Mario possuir objetos e inimigos.",
     "data_criacao": 2017,
     "link": "https://www.nintendo.com/store/products/super-mario-odyssey-switch/",
@@ -519,6 +562,7 @@
   },
   {
     "nome": "Horizon Zero Dawn",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/y22CV4i2a2mOU22A0z2sE6eC.png",
     "descricao": "Um RPG de ação em mundo aberto ambientado em um futuro pós-apocalíptico onde a humanidade regrediu a tribos primitivas e máquinas robóticas gigantes dominam a terra.",
     "data_criacao": 2017,
     "link": "https://www.playstation.com/pt-br/games/horizon-zero-dawn/",
@@ -531,6 +575,7 @@
   },
   {
     "nome": "Ghost of Tsushima",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/y22CV4i2a2mOU22A0z2sE6eC.png",
     "descricao": "Um jogo de ação e aventura em mundo aberto que coloca o jogador no papel de Jin Sakai, um dos últimos samurais, durante a primeira invasão mongol no Japão.",
     "data_criacao": 2020,
     "link": "https://www.playstation.com/pt-br/games/ghost-of-tsushima/",
@@ -544,6 +589,7 @@
   },
   {
     "nome": "Baldur's Gate 3",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202306/1219/236063c71b761a3b3f23554a32a281549a7143c442b281b3.png",
     "descricao": "Um RPG baseado no universo de Dungeons & Dragons, oferecendo liberdade sem precedentes para explorar, experimentar e interagir com um mundo que reage às suas escolhas.",
     "data_criacao": 2023,
     "link": "https://baldursgate3.game/",
@@ -556,6 +602,7 @@
   },
   {
     "nome": "Dead Cells",
+    "imagem": "https://cdn.cloudflare.steamstatic.com/steam/apps/588650/header.jpg?t=1701423424",
     "descricao": "Um jogo de ação e plataforma 'roguevania' (roguelite + metroidvania). O jogador explora um castelo em constante mudança, desbloqueando novas armas e habilidades a cada morte.",
     "data_criacao": 2018,
     "link": "https://dead-cells.com/",
@@ -568,6 +615,7 @@
   },
   {
     "nome": "Control",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/y22CV4i2a2mOU22A0z2sE6eC.png",
     "descricao": "Um jogo de ação e aventura em terceira pessoa com elementos sobrenaturais. O jogador controla Jesse Faden, que adquire poderes telecinéticos enquanto explora a misteriosa agência secreta 'Federal Bureau of Control'.",
     "data_criacao": 2019,
     "link": "https://www.controlgame.com/",
@@ -580,6 +628,7 @@
   },
   {
     "nome": "It Takes Two",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202012/0813/T4sB4b6a2q069441IkaO97jV.png",
     "descricao": "Um jogo de plataforma e aventura projetado exclusivamente para jogo cooperativo. Dois jogadores controlam um casal em crise que foi transformado em bonecos e deve trabalhar junto para superar desafios.",
     "data_criacao": 2021,
     "link": "https://www.ea.com/games/it-takes-two",
@@ -592,6 +641,7 @@
   },
   {
     "nome": "Death Stranding",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202106/0811/A9L2o81aA5wVn2a2c3C0g244.png",
     "descricao": "Um jogo de ação e exploração de Hideo Kojima. Em um mundo pós-apocalíptico, o jogador controla Sam Porter Bridges, um entregador que deve reconectar cidades isoladas e salvar a humanidade.",
     "data_criacao": 2019,
     "link": "https://www.kojimaproductions.jp/en/death-stranding-pc",
@@ -604,6 +654,7 @@
   },
   {
     "nome": "Final Fantasy VII Remake",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2723/y22CV4i2a2mOU22A0z2sE6eC.png",
     "descricao": "A primeira parte de uma recriação do clássico RPG de 1997. O jogo expande a história de Midgar, com um sistema de combate que mistura ação em tempo real com elementos estratégicos.",
     "data_criacao": 2020,
     "link": "https://ffvii-remake.square-enix-games.com/",

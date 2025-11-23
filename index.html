@@ -8,12 +8,19 @@
 </head>
 <body>
     <header>
-        <h1>base de conhecimento</h1>
+        <h1>Base de conhecimento</h1>
         <div>
              <input type="search" id="caixa-busca" placeholder="Buscar jogo...">
             <button id="botao-busca">buscar</button>
+            <select id="filtro-ordem">
+                <option value="relevancia">Relevância</option>
+                <option value="az">Ordem Alfabética (A-Z)</option>
+                <option value="za">Ordem Alfabética (Z-A)</option>
+            </select>
         </div>
     </header>
+
+    <nav class="filtro-iniciais"></nav>
 
     <main>
         <section class="card-container">

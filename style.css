@@ -63,6 +63,21 @@ div input:focus {
     box-shadow: 0 0 0 0.1rem var(--tertiary-color); /* Adiciona uma sombra de caixa para indicar foco */
 }
 
+#filtro-ordem {
+    padding: 0.375rem 0.75rem;
+    border-radius: 1rem;
+    border: 1px solid var(--tertiary-color);
+    background: var(--bg-color);
+    color: var(--secondary-color);
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#filtro-ordem:focus {
+    outline: none;
+}
+
 #botao-busca {
     padding: 1rem 2rem; /* Espaçamento interno */
     border-radius: 1rem; /* Arredonda as bordas */
@@ -90,31 +105,50 @@ div input:focus {
 
 main {
     overflow-y: scroll; /* Adiciona uma barra de rolagem vertical se o conteúdo exceder a altura */
-    max-width: 80rem; /* Largura máxima do conteúdo principal */
-    margin: 0 auto; /* Centraliza o conteúdo principal horizontalmente */
     margin-top: 2rem; /* Margem no topo */
     height: calc(100vh - 10rem - 4rem); /* Calcula a altura para preencher o espaço restante da tela */
 }
 
+.card-container {
+    max-width: 80rem; /* Largura máxima do conteúdo */
+    margin: 0 auto; /* Centraliza o conteúdo */
+    padding: 0 1rem; /* Adiciona um respiro nas laterais */
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
 article {
-    background: none; /* Sem cor de fundo */
-    border-radius: 0; /* Sem bordas arredondadas */
-    padding: 0; /* Remove o padding */
-    padding: 0 1rem; /* Espaçamento interno nos lados */
-    margin-bottom: 1.25rem; /* Margem inferior */
-    box-shadow: none; /* Sem sombra */
-    transition: background-color 0.3s ease, border-bottom-color 0.3s ease; /* Transição suave */
-    border-bottom: 1px solid var(--bg-color); /* Borda inferior */
-    padding-bottom: 1.5rem; /* Espaçamento interno inferior */
+    background: #292a2d; /* Cor de fundo para o card */
+    border-radius: 8px; /* Bordas arredondadas */
+    padding: 1rem; /* Espaçamento interno */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Sombra sutil */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transição suave */
+    border-bottom: none; /* Remove a borda inferior anterior */
+    display: flex;
+    flex-direction: column; /* Organiza imagem e texto em coluna */
+    gap: 0; /* Remove o espaço entre os itens flex */
 }
 
 article:hover {
     transform: scale(1.01); /* Aumenta ligeiramente o tamanho ao passar o mouse */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25); /* Aumenta a sombra no hover */
     cursor: pointer; /* Muda o cursor para uma mão */
 }
 
+/* Estilos para a imagem do card */
+.card-imagem {
+    width: 100%; /* Imagem ocupa toda a largura do card */
+    aspect-ratio: 256 / 370; /* Proporção retangular vertical */
+    object-fit: contain; /* Garante que a imagem inteira apareça, sem cortes */
+    border-radius: 4px; /* Bordas levemente arredondadas */
+    transition: transform 0.3s ease;
+    margin-bottom: 1rem; /* Espaço entre a imagem e o título */
+    background-color: #1c1c1e; /* Fundo escuro para preencher espaços vazios (letterbox) */
+}
+
 article h2 {
-    margin-top: 1rem; /* Remove a margem superior */
+    margin-top: 0; /* Remove a margem superior */
     font-weight: 600; /* Peso da fonte */
     font-size: 1.6rem; /* Tamanho da fonte */
     border-bottom: none; /* Sem borda inferior */
